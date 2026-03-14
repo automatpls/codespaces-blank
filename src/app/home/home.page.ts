@@ -34,5 +34,6 @@ export class HomePage {
 btnClick(){
   this.myname = this.myname + "!"
 }
+
 }
 
