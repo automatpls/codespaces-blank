@@ -12,12 +12,46 @@
     <ion-label>{{element}}</ion-label>
   </ion-item>
 </ion-list>
+<ion-card>
+  <ion-card-header>
+    <ion-card-title>Введите нового чемпиона</ion-card-title>
+  </ion-card-header>
+<ion-card-content>
+<ion-list>
+  <ion-item>
+    <ion-input label="Твое имя"
+      [(ngModel)]="newhero.heroname"></ion-input>
+  </ion-item>
+  <ion-item>
+      <ion-input label="Кол-во здоровья"
+      [(ngModel)]="newhero.power"></ion-input>
+  </ion-item>  
+  <ion-item>
+    <ion-input label="Кол-во маны"
+    [(ngModel)]="newhero.mana"></ion-input>
+  </ion-item>
+</ion-list>
+</ion-card-content>
+</ion-card>
 <ion-button (click)="btnClick()"> Добавить !</ion-button>
+
 <ion-grid>
+  <ion-row>
+    <ion-col>Названия героев</ion-col>
+    <ion-col>Здоровье</ion-col>
+    <ion-col>Манапул</ion-col>
+    <ion-col>id</ion-col>
+  </ion-row>
   <ion-row *ngFor ="let element of heroes">
-    <ion-col>{{ element .Heroname }}</ion-col>
-    <ion-col>2</ion-col>
-    <ion-col>3</ion-col>
+    <ion-col>{{ element.heroname }}</ion-col>
+    <ion-col>{{ element.power }}</ion-col>
+    <ion-col>{{ element.mana }}</ion-col>
+    <ion-col>{{ element.uid}}</ion-col>
+    <ion-col>
+    <ion-button >
+    <ion-icon name="trash-outline" aria-hidden="false"></ion-icon>
+  </ion-button>
+  </ion-col>
   </ion-row>
 </ion-grid>
 </ion-content>
