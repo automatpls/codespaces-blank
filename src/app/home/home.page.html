@@ -47,11 +47,8 @@
     <ion-col>{{ element.power }}</ion-col>
     <ion-col>{{ element.mana }}</ion-col>
     <ion-col>{{ element.uid}}</ion-col>
-    <ion-col>
-    <ion-button >
-    <ion-icon name="trash-outline" aria-hidden="false"></ion-icon>
-  </ion-button>
-  </ion-col>
+    <ion-col> <ion-button (click)="delClick(element.uid)"><ion-icon name="trash-outline" aria-hidden="false"></ion-icon></ion-button></ion-col>
+
   </ion-row>
 </ion-grid>
 </ion-content>

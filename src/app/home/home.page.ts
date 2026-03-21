@@ -41,8 +41,9 @@ newhero: Heroes = {
 
     
   btnClick() {
-  this.heroes.push({ ...this.newhero });
-  
+  this.heroes.push({...this.newhero, uid: v4()});
 }
-  
+  delClick(el:string){
+    this.heroes = this.heroes.filter((record)=>record.uid != el)
+  }
 }
